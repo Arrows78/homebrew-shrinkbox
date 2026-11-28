@@ -1,6 +1,6 @@
 cask "shrinkbox" do
-  version "0.5.0"
-  sha256 "0b9bda562bdfb160d27af25cef2a224d7be99bca7ec076a1ae7ab059a970d3c2"
+  version "0.5.1"
+  sha256 "73f52f8117d672516805b805bec2195d0a6f46e6bd33d7b213364ae34ff9486b"
 
   url "https://github.com/Arrows78/Shrinkbox/releases/download/v#{version}/Shrinkbox-#{version}.zip"
   name "Shrinkbox"
